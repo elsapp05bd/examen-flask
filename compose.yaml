@@ -1,7 +1,6 @@
 services:
   flask:
-    build: .
-    image: examen-flask:local
+    image: ghcr.io/elsapp05bd/examen-flask:${IMAGE_TAG:-latest}
     container_name: examen-flask
     restart: unless-stopped
     ports:
