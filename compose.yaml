@@ -1,0 +1,14 @@
+services:
+  flask:
+    build: .
+    image: examen-flask:local
+    container_name: examen-flask
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8095:5000"
+    networks:
+      - proxy
+
+networks:
+  proxy:
+    external: true
